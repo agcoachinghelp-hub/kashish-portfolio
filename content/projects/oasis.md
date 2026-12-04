@@ -2,10 +2,19 @@
 order: 3
 code: ""
 title: "OASIS"
-status: coming-soon
+status: published
 colour: "#C8BCA0"
 accent: "#C8BCA0"
 ink: "#2A2A26"
+gallery:
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-01.webp", alt: "OASIS portfolio page 1 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-02.webp", alt: "OASIS portfolio page 2 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-03.webp", alt: "OASIS portfolio page 3 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-04.webp", alt: "OASIS portfolio page 4 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-05.webp", alt: "OASIS portfolio page 5 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-06.webp", alt: "OASIS portfolio page 6 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-07.webp", alt: "OASIS portfolio page 7 of 8", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/oasis/page-08.webp", alt: "OASIS portfolio page 8 of 8", width: 2000, height: 1414 }
 ---
 
 *Aligning movement, people & space.*

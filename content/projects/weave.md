@@ -3,10 +3,15 @@ order: 7
 code: ""
 title: "WEAVE"
 subtitle: "Facade Design"
-status: coming-soon
+status: published
 colour: "#F2F2EE"
 accent: "#F2F2EE"
 ink: "#2A2A26"
+gallery:
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-01.webp", alt: "WEAVE portfolio page 1 of 4", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-02.webp", alt: "WEAVE portfolio page 2 of 4", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-03.webp", alt: "WEAVE portfolio page 3 of 4", width: 2000, height: 1414 }
+  - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-04.webp", alt: "WEAVE portfolio page 4 of 4", width: 2000, height: 1414 }
 ---
 
 A north-facing facade design for a couple living in a small double-storey house near the Northern Beaches, directly opposite a public park. Active and health conscious, they love walks in nature, waking up to natural light, growing their own food and filling their home with plants.
