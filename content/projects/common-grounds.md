@@ -1,6 +1,6 @@
 ---
 order: 4
-code: CODE_004
+code: ""
 title: "COMMON GROUNDS"
 subtitle: "City Centre"
 status: published

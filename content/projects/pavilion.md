@@ -1,6 +1,6 @@
 ---
 order: 6
-code: CODE_006
+code: ""
 title: "PAVILION"
 status: coming-soon
 colour: "#ECD050"

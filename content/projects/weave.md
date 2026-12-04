@@ -1,6 +1,6 @@
 ---
 order: 7
-code: CODE_007
+code: ""
 title: "WEAVE"
 subtitle: "Facade Design"
 status: coming-soon

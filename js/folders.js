@@ -126,7 +126,7 @@ function folderHTML(p, i, n) {
   <a class="${classes.join(' ')}" href="#project/${encodeURIComponent(p.slug)}"
       data-slug="${esc(p.slug)}" style="${styleVars(p, i, t)}">
     <span class="folder__leaf" aria-hidden="true"></span>
-    <span class="folder__tab">${tabHTML(code ? { desk: `${code} // ${title}`, phone: code } : { desk: title, phone: title })}</span>
+    <span class="folder__tab">${tabHTML(code ? { desk: `${code} // ${title}`, phone: code } : { desk: title, phone: p.index ? title : '' })}</span>
     <span class="folder__face">
       <span class="folder__strip">
         <span class="folder__label">${titleHTML(title, p.index ? ' folder__title--index' : '')}</span>
