@@ -1,3 +1,14 @@
+/* Fonts matched to Kashish's Canva portfolio: Aileron (headings), Montserrat (body). Self-hosted. */
+@font-face{font-family:'Aileron';src:url('../assets/fonts/aileron-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Aileron';src:url('../assets/fonts/aileron-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Aileron';src:url('../assets/fonts/aileron-latin-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Aileron';src:url('../assets/fonts/aileron-latin-800-normal.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../assets/fonts/montserrat-latin-400-normal.woff2') format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../assets/fonts/montserrat-latin-500-normal.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../assets/fonts/montserrat-latin-600-normal.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../assets/fonts/montserrat-latin-700-normal.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'Montserrat';src:url('../assets/fonts/montserrat-latin-400-italic.woff2') format('woff2');font-weight:400;font-style:italic;font-display:swap}
+
 /* ==========================================================================
    base.css - visual system, nav, landing, Get in Touch, footer
 
@@ -16,7 +27,7 @@
   --paper: #D8D1C2;                      /* a sheet a shade lighter than --bg */
 
   /* Type */
-  --font-body: var(--font-display);      /* Archivo at normal width */
+  --font-body: 'Montserrat', var(--font-display);
   --track-label: .14em;
 
   --text-2xs: .75rem;    /* 12px  codes (12px is the minimum anywhere) */
@@ -358,11 +369,11 @@ html.project-open body { overflow: hidden; }
   display: block;
   font-family: var(--font-display);
   font-stretch: 125%;
-  font-weight: 900;
+  font-weight: 700;
   /* --name-fs is fitted by cover.js so the longest word fills the column */
   /* Fallback before/without JS: roughly fits "KASHISH" (about 6.7em wide) */
   font-size: var(--name-fs, min(16.5cqi, 20vh));
-  font-family: 'Archivo', 'Archivo Name Fallback', var(--font-display);
+  font-family: 'Aileron', 'Archivo Name Fallback', var(--font-display);
   line-height: .86;
   letter-spacing: -.02em;
   text-transform: uppercase;
@@ -379,9 +390,9 @@ html.project-open body { overflow: hidden; }
   overflow: hidden;
   visibility: hidden;
   pointer-events: none;
-  font-family: 'Archivo', 'Archivo Name Fallback', var(--font-display);
+  font-family: 'Aileron', 'Archivo Name Fallback', var(--font-display);
   font-stretch: 125%;
-  font-weight: 900;
+  font-weight: 700;
   font-size: 100px;
   letter-spacing: -.02em;
   text-transform: uppercase;
