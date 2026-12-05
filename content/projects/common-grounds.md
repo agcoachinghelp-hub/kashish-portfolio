@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 6
 code: ""
 title: "COMMON GROUNDS"
 subtitle: "City Centre"

@@ -1,5 +1,5 @@
 ---
-order: 8
+order: 1
 code: ""
 title: "TEMPERED GROUND"
 subtitle: "High-density mixed-use development · Berlayar, Singapore"

@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 4
 code: ""
 title: "WEAVE"
 subtitle: "Facade Design"
