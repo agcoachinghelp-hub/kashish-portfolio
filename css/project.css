@@ -6,7 +6,7 @@ html.project-open { overflow: hidden; }
   --pv-inset: 14px;          /* gap between viewport and panel */
   --pv-bw: 11px;             /* folder border (card stock) */
   --pv-tab-h: 28px;          /* folder tab height above the panel */
-  --pv-paper: #F4EFE5;
+  --pv-paper: #F0ECE8;          /* = the page colour of her Canva portfolio pages (Kashish, 5 Dec) */
   --pv-paper-2: #E9E3D5;
   --pv-ink: var(--ink, #2A2A26);
   --pv-muted: rgba(42, 42, 38, .74);  /* >= 4.5:1 on both paper tones (computed) */

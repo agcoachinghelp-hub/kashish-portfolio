@@ -396,6 +396,7 @@ export function initProjectView(projects, site) {
     view.style.setProperty('--pv-folder', p.colour);
     view.style.setProperty('--pv-accent', p.accent);
     view.style.setProperty('--pv-folder-ink', p.ink);
+    if (p.paper) view.style.setProperty('--pv-paper', p.paper); else view.style.removeProperty('--pv-paper');
     tab.firstElementChild.textContent = tabText(names(p));
     root.style.backgroundColor = p.accent;
     document.body.style.backgroundColor = p.accent;

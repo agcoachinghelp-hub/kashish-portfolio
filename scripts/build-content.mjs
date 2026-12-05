@@ -129,6 +129,8 @@ async function main() {
       colour: colour(d.colour, '#E9E2D2'),
       accent: colour(d.accent, '#3A3A35'),
       ink: colour(d.ink, '#2A2A26'),
+      // Kashish, 5 Dec: the page behind the images matches the page colour of her portfolio pages.
+      paper: d.paper ? colour(d.paper, '#F0ECE8') : '',
       year: str(d.year),
       cover: image(d.cover, ctx),
       meta: (d.meta || []).filter((m) => m && m.label).map((m) => ({ label: str(m.label), value: str(m.value) })),

@@ -7,6 +7,7 @@ status: published
 colour: "#F2F2EE"
 accent: "#F2F2EE"
 ink: "#2A2A26"
+paper: "#FCFCFC"
 gallery:
   - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-01.webp", alt: "WEAVE portfolio page 1 of 4", width: 2000, height: 1414 }
   - { type: image, layout: bleed, blend: none, image: "assets/projects/weave/page-02.webp", alt: "WEAVE portfolio page 2 of 4", width: 2000, height: 1414 }
