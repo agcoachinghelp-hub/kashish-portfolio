@@ -102,7 +102,7 @@ function photoHTML(img) {
   return `<span class="folder__photo" aria-hidden="true" style="--pw:${pw}px; --ph:${Math.round(nh / 2)}px"><img src="${esc(img.src)}"${srcset} alt="" loading="lazy" decoding="async"></span>`;
 }
 
-const styleVars = (p, i, t) => `--folder:${esc(p.colour)}; --accent:${esc(p.accent)}; --ink:${esc(p.ink)}; --i:${i}; --t:${t}; --tab:${tabColour(p.colour, p.ink)}`;
+const styleVars = (p, i, t) => `--folder:${esc(p.colour)}; --accent:${esc(p.accent)}; --ink:${esc(p.ink)}; --i:${i}; --t:${t}; --tab:${tabColour(p.colour, p.ink)}${p.texture ? `; --texture:url('${esc(p.texture)}')` : ''}`;
 const lightInk = (p) => { const k = rgb(p.ink); return !!k && lum(k) > 0.4; };
 
 function folderHTML(p, i, n) {

@@ -131,6 +131,8 @@ async function main() {
       ink: colour(d.ink, '#2A2A26'),
       // Kashish, 5 Dec: the page behind the images matches the page colour of her portfolio pages.
       paper: d.paper ? colour(d.paper, '#F0ECE8') : '',
+      // Kashish, 5 Dec: a folder can wear a texture cut from her own page (Weave's plaster).
+      texture: str(d.texture),
       year: str(d.year),
       cover: image(d.cover, ctx),
       meta: (d.meta || []).filter((m) => m && m.label).map((m) => ({ label: str(m.label), value: str(m.value) })),

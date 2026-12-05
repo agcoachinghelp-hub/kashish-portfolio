@@ -4,9 +4,9 @@ code: ""
 title: "TEMPERED GROUND"
 subtitle: "High-density mixed-use development · Berlayar, Singapore"
 status: published
-colour: "#7C8B6A"
-accent: "#7C8B6A"
-ink: "#1E2318"
+colour: "#EDE8DF"
+accent: "#EDE8DF"
+ink: "#2A2A26"
 gallery:
   - { type: image, layout: bleed, blend: none, image: "assets/projects/tempered-ground/page-01.webp", alt: "TEMPERED GROUND portfolio page 1 of 6", width: 2000, height: 1414 }
   - { type: image, layout: bleed, blend: none, image: "assets/projects/tempered-ground/page-02.webp", alt: "TEMPERED GROUND portfolio page 2 of 6", width: 2000, height: 1414 }

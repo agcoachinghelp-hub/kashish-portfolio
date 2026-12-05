@@ -3,9 +3,9 @@ order: 7
 code: ""
 title: "STACKED"
 status: published
-colour: "#E4E4E0"
-accent: "#E4E4E0"
-ink: "#2A2A26"
+colour: "#846048"
+accent: "#846048"
+ink: "#F4EFE5"
 paper: "#E8E8E4"
 gallery:
   - { type: image, layout: bleed, blend: none, image: "assets/projects/stacked/page-01.webp", alt: "STACKED portfolio page 1 of 6", width: 2000, height: 1414 }

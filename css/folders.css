@@ -131,6 +131,9 @@ a.folder { will-change: transform; }
       rgba(0, 0, 0, 0) 72%,
       rgba(0, 0, 0, .05) 100%);
 }
+/* A folder can wear a texture from her own page (Weave): laid under the grain. */
+.folder__face { background-image: var(--texture, none); background-size: cover; background-position: center; }
+.folder__tab { background-image: var(--texture, none); background-size: cover; background-position: center; }
 /* Grain, kept soft */
 .folder__face::before {
   content: "";
